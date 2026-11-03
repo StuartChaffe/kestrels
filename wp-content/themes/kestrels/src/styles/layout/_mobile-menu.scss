@@ -49,14 +49,14 @@ body.nav-open {
 			text-decoration: none;
 			letter-spacing: 0;
 			&:hover {
-				color: var(--color-secondary);
+				color: var(--color-secondary);c
 			}
 		}
 		.dropdown-button {
 			border: 0;
 			appearance: none;
 			cursor: pointer;
-			padding: 1.6rem;
+			padding: 1.45rem;
 			background-color: var(--color-secondary);
 			position: absolute;
 			right: 0;

@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 - Custom HTML block (`core/html`) is now available on pages and inside the Content Block
-- Custom HTML output is wrapped in `.custom-html`, which keeps it within `--container-width-s`
+- Custom HTML output is wrapped in `.custom-html`, which keeps it within `--container-width-s` and adds standard top and bottom spacing
 
 ## 2026-10-26
 

@@ -8,6 +8,11 @@
 			margin-left: 0.5rem;
 		}
 	}
+
+	// Space whatever follows. Not needed when the buttons end their container.
+	&:not(:last-child) {
+		margin-bottom: var(--spacing-l);
+	}
 }
 .btn, .wp-block-button__link, .wpcf7-submit {
 	--button-bg: var(--color-primary);

@@ -83,7 +83,7 @@ function kestrels_remove_default_blocks($allowed_blocks){
 	unset($registered_blocks['core/freeform']);
 	unset($registered_blocks['core/gallery']);
 	unset($registered_blocks['core/group']);
-	unset($registered_blocks['core/html']);
+	// unset($registered_blocks['core/html']);
 	unset($registered_blocks['core/latest-comments']);
 	unset($registered_blocks['core/latest-posts']);
 	unset($registered_blocks['core/loginout']);

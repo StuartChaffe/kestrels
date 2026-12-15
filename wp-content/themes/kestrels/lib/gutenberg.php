@@ -144,3 +144,16 @@ function kestrels_remove_default_blocks($allowed_blocks){
 	return $registered_blocks;
 }
 add_filter('allowed_block_types_all', 'kestrels_remove_default_blocks');
+
+/**
+ * Wrap Custom HTML blocks so they sit within the container width,
+ * whatever element the HTML starts with.
+ */
+function kestrels_wrap_custom_html( $block_content ) {
+	if ( '' === trim( $block_content ) ) {
+		return $block_content;
+	}
+
+	return '<div class="custom-html">' . $block_content . '</div>';
+}
+add_filter( 'render_block_core/html', 'kestrels_wrap_custom_html' );
